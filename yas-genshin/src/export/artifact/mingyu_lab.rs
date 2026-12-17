@@ -149,6 +149,8 @@ impl ArtifactSetName {
             ArtifactSetName::DisenchantmentInDeepShadow => "disenchantment_in_deep_shadow",
             ArtifactSetName::ScarletProof => "scarlet_proof",
             ArtifactSetName::HeartOfTheFurnace => "heart_of_the_furnace",
+            ArtifactSetName::EpochalAdvent => "epochal_advent",
+            ArtifactSetName::EmpyreanSojourn => "empyrean_sojourn",
 
             // Not supported by Mingyulab
             ArtifactSetName::Adventurer => unreachable!(),

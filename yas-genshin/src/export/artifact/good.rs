@@ -175,6 +175,8 @@ impl ArtifactSetName {
             ArtifactSetName::DisenchantmentInDeepShadow => "DisenchantmentInDeepShadow",
             ArtifactSetName::ScarletProof => "ScarletProof",
             ArtifactSetName::HeartOfTheFurnace => "HeartOfTheFurnace",
+            ArtifactSetName::EpochalAdvent => "EpochalAdvent",
+            ArtifactSetName::EmpyreanSojourn => "EmpyreanSojourn",
         }
     }
 }
